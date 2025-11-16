@@ -1,5 +1,11 @@
 # 💫 Cheeth:
-Welcome to my github account I'm Cheeth.Experienced professional with a strong background in IoT development, specializing in ESP32 and ESP8266 platforms. Proficient in SolidWorks for hardware design, and skilled in programming languages including Arduino, Python, and C#. Proven track record in creating innovative solutions for IoT projects. Passionate about leveraging technology to drive efficiency and solve complex challenges. Open to collaboration and networking within the IoT and engineering communities.
+Welcome to my github account I'm Cheeth.Experienced professional with a strong background in IoT and robotics development, specializing in ESP32 and ESP8266 platforms. Skilled in 3D conception and hardware design using SolidWorks, with additional expertise in electrical engineering for integrated system development.
+
+Proficient in Arduino, Python, and C#, with hands-on experience in AI model development, computer vision, and machine learning training using Python-based frameworks. Successfully delivered innovative solutions across IoT, robotics, and automation projects.
+
+In addition, experienced in cybersecurity research and development, including work on ransomware behavior analysis, packet sniffers, and network-level security tools.
+
+Passionate about leveraging technology to solve complex interdisciplinary challenges and continuously exploring new ways to drive innovation. Open to collaboration and networking within the IoT, robotics, AI, and cybersecurity communities.
 
 
 # 💻 Tech Stack:
